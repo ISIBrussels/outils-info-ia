@@ -11,7 +11,7 @@ footer: "[Accueil](../../index.html)"
 
 Outils IA
 
-Gemini + NotebookLM + Google AI Studio
+Gemini + Gemini Notebook
 
 ---
 

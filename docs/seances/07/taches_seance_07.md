@@ -1,6 +1,6 @@
 # Séance 7 — Tâches évaluées
 
-Thème : Outils IA : Gemini + NotebookLM + Google AI Studio
+Thème : Outils IA : Gemini + Gemini Notebook
 
 <nav class="page-nav">
   <a href="../../index.html">Accueil</a>
