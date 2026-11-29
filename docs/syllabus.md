@@ -25,13 +25,13 @@ Activité d'apprentissage **Outils informatiques & IA**, 1<sup>e</sup> année in
 - planifier avec Agenda et organiser Drive (arborescence, nommage, droits, sync)
 - produire Docs, Sheets et Slides structurés et collaboratifs
 - enchaîner Forms → Sheets → graphique (collecte et visualisation)
-- utiliser Gemini, NotebookLM et Google AI Studio comme copilotes (prompts, sources, vérification)
+- utiliser Gemini et Gemini Notebook comme copilotes (prompts, sources, vérification)
 - appliquer une charte d'usage académique responsable de l'IA.
 
 ## Périmètre
 
 1. **Suite Google** : Gmail, Agenda, Drive, Docs, Sheets (×2), Slides
-2. **IA Google** : Gemini, NotebookLM, Google AI Studio
+2. **IA Google** : Gemini, Gemini Notebook
 3. **Hors périmètre plein** : Google Sites (éventuel greffon / option, pas de séance dédiée)
 
 ## Format des séances
@@ -63,7 +63,7 @@ Pas d'examen écrit pour cette activité : la note repose sur les tâches.
 | 4 | 1 h 30 | Google Sheets (1) : tableaux, formules de base, mise en forme |
 | 5 | 1 h 30 | Google Sheets (2) : filtres, validation, MFC, graphiques, Forms → Sheets |
 | 6 | 1 h 30 | Google Slides : layouts, thème / masque, texte, images, notes, présentation, collab |
-| 7 | 1 h 30 | Outils IA : Gemini, NotebookLM, Google AI Studio |
+| 7 | 1 h 30 | Outils IA : Gemini, Gemini Notebook |
 
 Les slides et les tâches de chaque séance sont accessibles depuis la [page d'accueil](index.html).
 
@@ -71,7 +71,7 @@ Les slides et les tâches de chaque séance sont accessibles depuis la [page d'a
 
 - Un **compte Google étudiant** (institutionnel) opérationnel
 - Accès web aux applications Google listées ci-dessus
-- Pour la séance IA : Gemini, NotebookLM et Google AI Studio (selon disponibilités du compte)
+- Pour la séance IA : Gemini et Gemini Notebook (selon disponibilités du compte)
 
 ## Contact
 
