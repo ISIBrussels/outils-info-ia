@@ -138,7 +138,7 @@ Pour une remise / relecture : **Viewer** suffit souvent (preuve stable, sans ris
 
 Invitez une personne nominative (compte Google), pas seulement un lien public anonyme.
 
-## Autres outils (flash)
+## Autres outils
 
 Aperçu uniquement, **pas** le cœur de la séance :
 
@@ -164,11 +164,17 @@ Pas de labo multi-fournisseurs ici : juste savoir que le paysage est plus large.
 
 ## Mode agentique : honnête
 
-**Mode agentique** : un agent qui enchaîne des actions de bout en bout.
+**Mode agentique** : ce n’est **pas** seulement générer du texte.
 
-- Chez Google, pour un compte étudiant en Belgique : **peu d’équivalent** fiable « grand public »
+C’est **faire des actions** :
+
+- appeler des **outils**
+- ouvrir le **navigateur**, lire ou écrire des **fichiers**
+- enchaîner des **étapes** vers un objectif
+- avec une **autonomie partielle** (l’agent avance, vous validez)
+
 - **Claude** est plutôt **leader** sur ce terrain
-- Briques Google souvent fragmentées, dév, payantes, ou **Tasks hors EEE**
+- Chez Google, pour un compte étudiant en Belgique : **faible** / peu d’équivalent fiable, ou **hors BE** (ex. Tasks)
 
 Pour ce cours : Gemini + Gemini Notebook = **copilotes**, pas agents autonomes. On vérifie toujours.
 
