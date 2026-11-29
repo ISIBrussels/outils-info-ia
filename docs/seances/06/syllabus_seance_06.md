@@ -56,7 +56,7 @@ Layouts utiles :
 | **Titre et deux colonnes** | Comparaison, schéma + texte |
 | **Section** | Transition entre parties |
 
-Changer de layout **ne casse** pas forcément le contenu, mais les zones se réorganisent. Vérifiez après.
+Changer de layout réorganise les zones : vérifiez le contenu après.
 
 ## Thème et arrière-plan
 
@@ -111,17 +111,19 @@ Disposition : alignez image et texte (guides d’alignement qui apparaissent au 
 
 Erreur fréquente : image écrasée (proportions cassées) ou trop petite pour la salle.
 
-## Formes et alignement
+## Formes
 
 **Insertion** → **Forme** : rectangles, flèches, bulles…
 
 Utile pour : schémas simples, encadrer une idée, flèches de flux.
 
+Un schéma clair > dix formes décoratives.
+
+## Alignement et groupes
+
 - Couleur de fond / bordure via la barre d’outils
 - **Organiser** → aligner / distribuer si plusieurs objets
 - **Grouper** des formes liées (déplacer d’un bloc)
-
-Un schéma clair > dix formes décoratives.
 
 ## Tableaux (aperçu)
 
@@ -165,7 +167,7 @@ Bouton **Diaporama** (ou **Affichage** → **Diaporama**).
 
 - Flèches / espace : diapo suivante
 - Écran présentateur : notes, aperçu suivante, timer
-- Pointeur laser / stylo selon le navigateur
+- Laser / stylo selon le navigateur
 
 Avant le jour J : tester **une fois** en plein écran (salle ou partage d’écran).
 
