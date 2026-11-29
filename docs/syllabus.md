@@ -15,7 +15,7 @@ Activité d'apprentissage **Outils informatiques & IA**, 1<sup>e</sup> année in
 | Format | Démonstration + tâches évaluées |
 | Compte | Google / Workspace étudiant |
 | Langue | Explications en français (interfaces souvent en anglais) |
-| Version | 2026-11-29 |
+| Version | 2026-11-29 (S7 slides) |
 
 ## Objectifs de fin de module
 
@@ -46,10 +46,10 @@ Chaque séance (1 h 30) suit en général ce rythme :
 ## Évaluation
 
 - **Évaluation continue** : tâches à effectuer **entre chaque séance**
-- Les consignes précises (critères, remise, deadline) sont sur la page **Tâches évaluées** de chaque séance
+- Les consignes précises (critères, remise, deadline) sont sur la page **Tâches évaluées** de chaque séance (S7 : TBA)
 - Deadline type : la veille de la séance suivante, **20:00** (Europe/Brussels), sauf indication contraire sur la page de tâches
 - Retard : pénalité de **−0,5** par tâche après l'heure limite (plancher 0)
-- Barème progressif (indicatif) : S3 Docs = 3 pts, S4 Sheets (1) = 3 pts, S5 Sheets (2) + Forms = 3 pts, S6 Slides = 4 pts
+- Barème contenus (indicatif) : S1 = 2, S2 = 2, S3 Docs = 4, S4 Sheets (1) = 3, S5 Sheets (2) + Forms = 3, S6 Slides = 4, S7 IA = 2 → total **/20**
 
 Pas d'examen écrit pour cette activité : la note repose sur les tâches.
 
