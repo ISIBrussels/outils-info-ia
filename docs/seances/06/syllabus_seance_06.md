@@ -206,9 +206,9 @@ Le lien Drive reste la version de **travail**. Le PDF est un **instantané**.
 6. Transitions discrètes, tester le **diaporama** une fois
 7. Fichier dans le **dossier Drive** du projet, nommé clairement
 
-## Tâches évaluées
+## Tâche : Remplir le Slides partagé (4 points)
 
-**TBA**
+Sur le **Slides S2** : 6 à 8 diapos protocole labo / matériel, **éditeur de thème** / masque, image + forme, notes ≥2 diapos, 2 commentaires, PDF daté.
 
 [Tâches évaluées](taches_seance_06.html)
 
