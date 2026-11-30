@@ -11,6 +11,9 @@ footer: "[Accueil](../../index.html)"
 
 Google Docs
 
+[Syllabus](syllabus_seance_03.html)
+[Tâches](taches_seance_03.html)
+
 ---
 
 ## Objectifs de la séance

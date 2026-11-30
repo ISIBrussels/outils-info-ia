@@ -13,6 +13,9 @@ Google Sheets (1)
 
 Tableaux, formules de base, mise en forme
 
+[Syllabus](syllabus_seance_04.html)
+[Tâches](taches_seance_04.html)
+
 ---
 
 ## Objectifs de la séance
