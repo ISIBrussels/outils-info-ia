@@ -1,6 +1,6 @@
 # Séance 7 — Tâches évaluées
 
-Thème : Outils IA : Gemini + Gemini Notebook
+Thème : Gemini Notebook : article, artefacts, partage Viewer
 
 <nav class="page-nav">
   <a href="../../index.html">Accueil</a>
@@ -8,7 +8,16 @@ Thème : Outils IA : Gemini + Gemini Notebook
   <a href="syllabus_seance_07.html">Syllabus</a>
 </nav>
 
-**TBA**
+## Tâche : Créer et partager un Gemini Notebook (2 points)
+
+Créez un Gemini Notebook (pas un simple chat Gemini). Nommez-le avec la date `YYYY-MM-DD_…` (ex. `2026-12-XX_OI_notebook-s7`).
+
+1. Ajoutez comme source un article scientifique de 10 pages ou plus (PDF ou équivalent, tout sujet accepté).
+2. Posez au moins une question dans le notebook et gardez une réponse ancrée aux sources (citation ou renvoi visible).
+3. Produisez au moins un artefact dans ou depuis le notebook : diapositives générées, podcast / overview audio, ou résumé écrit.
+4. Invitez l’enseignant (`shuraux@he2b.be`) en Viewer (lecture seule) via le partage du notebook.
+
+L’enseignant vérifie via l’invitation du notebook (pas via un chat Gemini partagé).
 
 **Deadline : la veille de la prochaine séance, 20:00**
 
