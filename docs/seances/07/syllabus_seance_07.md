@@ -189,9 +189,9 @@ Check-list :
 5. Préférer le notebook **ancré** pour travailler un document long
 6. Relire comme si c’était **votre** texte (parce que ça l’est)
 
-## Tâches évaluées
+## Tâche : Créer et partager un Gemini Notebook (2 points)
 
-**TBA** (2 points)
+Gemini Notebook fondé sur un article scientifique ≥ 10 pages, chat ancré, ≥ 1 artefact (slides / podcast / résumé), invite Viewer vers `shuraux@he2b.be`.
 
 [Tâches évaluées](taches_seance_07.html)
 

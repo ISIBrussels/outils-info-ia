@@ -233,9 +233,9 @@ Check-list :
 
 ---
 
-## Tâches évaluées
+## Tâche : Créer et partager un Gemini Notebook (2 points)
 
-**TBA**
+Gemini Notebook fondé sur un article scientifique ≥ 10 pages, chat ancré, ≥ 1 artefact (slides / podcast / résumé), invite Viewer vers `shuraux@he2b.be`.
 
 [Tâches évaluées](taches_seance_07.html)
 
