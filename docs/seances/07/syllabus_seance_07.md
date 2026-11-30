@@ -13,7 +13,7 @@
 - Utiliser **Gemini Notebook** : sources, chat ancré, artefacts
 - Situer rapidement d’**autres** outils (aperçu, pas le cœur)
 - Savoir que la **concurrence** existe (Claude, OpenAI / ChatGPT…)
-- Distinguer **copilote** et **mode agentique** (honnête, court)
+- Distinguer **copilote** et **mode agentique**
 
 ## Qu’est-ce qu’un LLM ?
 
@@ -162,7 +162,7 @@ Ce cours se concentre sur l’écosystème **Google** accessible aux comptes ét
 
 Pas de labo multi-fournisseurs ici : juste savoir que le paysage est plus large.
 
-## Mode agentique : honnête
+## Mode agentique
 
 **Mode agentique** : ce n’est **pas** seulement générer du texte.
 
@@ -172,6 +172,8 @@ C’est **faire des actions** :
 - ouvrir le **navigateur**, lire ou écrire des **fichiers**
 - enchaîner des **étapes** vers un objectif
 - avec une **autonomie partielle** (l’agent avance, vous validez)
+
+## Mode agentique : Claude et Google
 
 - **Claude** est plutôt **leader** sur ce terrain
 - Chez Google, pour un compte étudiant en Belgique : **faible** / peu d’équivalent fiable, ou **hors BE** (ex. Tasks)
