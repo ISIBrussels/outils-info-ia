@@ -173,7 +173,7 @@ C’est **faire des actions** :
 - enchaîner des **étapes** vers un objectif
 - avec une **autonomie partielle** (l’agent avance, vous validez)
 
-## Mode agentique : Claude et Google
+## Claude vs Google
 
 - **Claude** est plutôt **leader** sur ce terrain
 - Chez Google, pour un compte étudiant en Belgique : **faible** / peu d’équivalent fiable, ou **hors BE** (ex. Tasks)
