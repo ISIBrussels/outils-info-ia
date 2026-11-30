@@ -13,6 +13,9 @@ Google Sheets (2) + Forms
 
 Filtres, validation, graphiques, collecte via Forms
 
+[Syllabus](syllabus_seance_05.html)
+[Tâches](taches_seance_05.html)
+
 ---
 
 ## Objectifs de la séance

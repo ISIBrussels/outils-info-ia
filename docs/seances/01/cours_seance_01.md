@@ -11,6 +11,9 @@ footer: "[Accueil](../../index.html)"
 
 Gmail, Agenda, (Tasks et Meet)
 
+[Syllabus](syllabus_seance_01.html)
+[Tâches](taches_seance_01.html)
+
 ---
 
 ## Objectifs de la séance

@@ -13,6 +13,9 @@ Outils IA Google
 
 Gemini + Gemini Notebook
 
+[Syllabus](syllabus_seance_07.html)
+[Tâches](taches_seance_07.html)
+
 ---
 
 ## Objectifs de la séance

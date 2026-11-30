@@ -13,6 +13,9 @@ Google Slides
 
 Présenter et structurer un support visuel
 
+[Syllabus](syllabus_seance_06.html)
+[Tâches](taches_seance_06.html)
+
 ---
 
 ## Objectifs de la séance
