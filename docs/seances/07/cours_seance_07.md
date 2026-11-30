@@ -243,6 +243,6 @@ Gemini Notebook fondé sur un article scientifique ≥ 10 pages, chat ancré, �
 
 ## Deadline
 
-**Deadline : la veille de la prochaine séance, 20:00**
+**Deadline : dimanche 27/12/2026, 20:00**
 
 [Tâches évaluées](taches_seance_07.html)
