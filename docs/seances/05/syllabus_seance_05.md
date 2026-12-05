@@ -217,7 +217,7 @@ Sur le **Sheet S4** : Form `YYYY-MM-DD_…` (5 à 7 questions), destination **fe
 
 ## Deadline
 
-**Deadline : la veille de la prochaine séance, 20:00**
+**Deadline : la veille de la S6, 20:00**
 
 [Tâches évaluées](taches_seance_05.html)
 

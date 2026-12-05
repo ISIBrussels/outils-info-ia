@@ -223,6 +223,6 @@ Sur le **Sheet S2** : `YYYY-MM-DD_…`, enseignant **éditeur** (pas propriétai
 
 ## Deadline
 
-**Deadline : la veille de la prochaine séance, 20:00**
+**Deadline : la veille de la S5, 20:00**
 
 [Tâches évaluées](taches_seance_04.html)

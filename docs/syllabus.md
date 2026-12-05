@@ -47,7 +47,7 @@ Chaque séance (1 h 30) suit en général ce rythme :
 
 - **Évaluation continue** : tâches à effectuer **entre chaque séance**
 - Les consignes précises (critères, remise, deadline) sont sur la page **Tâches évaluées** de chaque séance
-- Deadline type : la veille de la séance suivante, **20:00** (Europe/Brussels), sauf indication contraire sur la page de tâches
+- Deadline type : la veille de la séance N+1, **20:00** (Europe/Brussels), ex. tâche S5 → veille de la S6. S7 : le premier dimanche des congés de Noël, **20:00** (sauf indication contraire sur la page de tâches)
 - Retard : pénalité de **−0,5** par tâche après l'heure limite (plancher 0)
 - Barème contenus (indicatif) : S1 = 2, S2 = 2, S3 Docs = 4, S4 Sheets (1) = 3, S5 Sheets (2) + Forms = 3, S6 Slides = 4, S7 IA = 2 → total **/20**
 

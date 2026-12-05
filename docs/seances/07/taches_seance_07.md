@@ -19,7 +19,7 @@ Créez un Gemini Notebook (pas un simple chat Gemini). Nommez-le avec la date `Y
 
 L’enseignant vérifie via l’invitation du notebook (pas via un chat Gemini partagé).
 
-**Deadline : dimanche 27/12/2026, 20:00**
+**Deadline : le premier dimanche des congés de Noël, 20:00**
 
 <nav class="page-nav">
   <a href="../../index.html">Accueil</a>

@@ -21,7 +21,7 @@ Ouvrez le Google Sheets du dossier partagé en séance 2 (celui où l'enseignant
 
 L'enseignant vérifie dans Drive (droits éditeur sur ce Sheet, contenu des feuilles).
 
-**Deadline : la veille de la prochaine séance, 20:00**
+**Deadline : la veille de la S5, 20:00**
 
 <nav class="page-nav">
   <a href="../../index.html">Accueil</a>

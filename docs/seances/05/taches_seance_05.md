@@ -21,7 +21,7 @@ Travaillez dans le Google Sheets déjà rempli en séance 4 (dossier séance 2).
 
 L’enseignant vérifie dans Drive sur le même fichier (éditeur depuis la séance 4). Le Form reste accessible (lien dans le dossier ou description du Sheet).
 
-**Deadline : la veille de la prochaine séance, 20:00**
+**Deadline : la veille de la S6, 20:00**
 
 <nav class="page-nav">
   <a href="../../index.html">Accueil</a>
