@@ -275,6 +275,6 @@ Noms lisibles (ex. `AAAA-MM-JJ_OutilsInfo_seance02-docs`).
 
 ## Deadline
 
-Réalisation des deux tâches : **au plus tard la veille de la prochaine séance, à 20:00**.
+Réalisation des deux tâches : **au plus tard la veille de la S3, à 20:00**.
 
 [Tâches évaluées](taches_seance_02.html)

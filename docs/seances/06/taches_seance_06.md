@@ -21,7 +21,7 @@ Travaillez dans le Google Slides déjà créé en séance 2 (dossier séance 2).
 
 L’enseignant vérifie dans Drive sur le même fichier (éditeur).
 
-**Deadline : la veille de la prochaine séance, 20:00**
+**Deadline : la veille de la S7, 20:00**
 
 <nav class="page-nav">
   <a href="../../index.html">Accueil</a>

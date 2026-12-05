@@ -214,7 +214,7 @@ Sur le **Slides S2** : 6 à 8 diapos protocole labo / matériel, **éditeur de t
 
 ## Deadline
 
-**Deadline : la veille de la prochaine séance, 20:00**
+**Deadline : la veille de la S7, 20:00**
 
 [Tâches évaluées](taches_seance_06.html)
 

@@ -206,7 +206,7 @@ Sur le **Doc S2** : **4 pages** (garde + 3), `YYYY-MM-DD_…`, garde / en-tête-
 
 ## Deadline
 
-**Deadline : la veille de la prochaine séance, 20:00**
+**Deadline : la veille de la S4, 20:00**
 
 [Tâches évaluées](taches_seance_03.html)
 

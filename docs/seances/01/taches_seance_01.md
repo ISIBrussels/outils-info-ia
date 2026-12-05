@@ -31,7 +31,7 @@ Sur l’événement :
 3. un créneau d’1 h, le samedi ou le dimanche avant la deuxième séance de cours
 4. un rappel
 
-**Deadline : la veille de la prochaine séance, 20:00**
+**Deadline : la veille de la S2, 20:00**
 
 <nav class="page-nav">
   <a href="../../index.html">Accueil</a>

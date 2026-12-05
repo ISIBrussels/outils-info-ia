@@ -32,7 +32,7 @@ Longueur : 1 page de garde + 3 pages de corps (4 pages au total).
 
 L’enseignant vérifie dans Drive (droits éditeur déjà en place depuis la S2).
 
-**Deadline : la veille de la prochaine séance, 20:00**
+**Deadline : la veille de la S4, 20:00**
 
 <nav class="page-nav">
   <a href="../../index.html">Accueil</a>
